@@ -1,0 +1,9 @@
+{
+  "name": "tuivision",
+  "companions": {
+    "recommended": [
+      "intercheck"
+    ],
+    "optional": []
+  }
+}
