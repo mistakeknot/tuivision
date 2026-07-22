@@ -1,0 +1,29 @@
+{
+  "name": "tuivision",
+  "version": "0.2.2",
+  "description": "TUI automation and visual testing - Playwright for terminal applications. Spawn, interact with, and screenshot TUI apps.",
+  "license": "MIT",
+  "keywords": [
+    "tui",
+    "terminal",
+    "automation",
+    "testing",
+    "screenshot",
+    "pty",
+    "xterm"
+  ],
+  "author": "MK",
+  "interface": {
+    "displayName": "tuivision",
+    "shortDescription": "TUI automation and visual testing - Playwright for terminal applications. Spawn, interact with, and screenshot TUI apps."
+  },
+  "skills": "./skills/",
+  "mcpServers": {
+    "tuivision": {
+      "command": "bash",
+      "args": [
+        "${KIMI_PLUGIN_ROOT}/scripts/start.sh"
+      ]
+    }
+  }
+}
